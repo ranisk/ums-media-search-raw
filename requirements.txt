@@ -8,13 +8,21 @@ unidecode>=1.4
 langdetect>=1.0
 requests>=2.32
 
-# Optional OCR and media dependencies
-# pytesseract>=0.3
-# faster-whisper>=1.0
-# sentence-transformers>=3.0
-# open-clip-torch>=2.0
-# ultralytics>=8.0
-# opencv-python-headless>=4.0
-# face-recognition>=1.3
-# insightface>=0.7
+# OCR, multilingual audio transcription, and visual similarity
+pytesseract>=0.3
+faster-whisper>=1.0
+sentence-transformers>=3.0
+transformers>=4.42
+torch>=2.3
+open-clip-torch>=2.0
+opencv-python-headless>=4.0
+ultralytics>=8.0
+insightface>=0.7
+onnxruntime>=1.17
+aksharamukha>=2.3
+huggingface_hub>=0.24
+librosa>=0.10
+soundfile>=0.12
+timm>=0.9
+sentencepiece>=0.2
 # ffmpeg must be installed system-wide
